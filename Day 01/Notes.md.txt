@@ -1,0 +1,23 @@
+#Day 1
+
+Started the 60 Days of AI Challenge.
+
+Activities:
+
+-Created AI Personality Profile
+-Set up GitHub Repository
+-Learned basic GitHub workflow
+
+
+Focus Areas:
+
+-AI
+-VLSI Design
+-Embedded Systems
+-MATLAB
+-Verilog HDL
+
+
+Next Step:
+
+Begin Prompt Engineering practice.

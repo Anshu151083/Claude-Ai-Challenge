@@ -1,0 +1,41 @@
+Prompt:
+
+Create a cinematic AI Personality Profile Poster (2026 Edition) using my uploaded photo as the exact face reference. Keep the face realistic and recognizable.
+
+Name: ANSHU
+Title: THE SILICON DREAMER
+Tagline: Building the Future, One Chip at a Time.
+
+Role: ECE Student | CSIR-NPL Intern | Future VLSI & Embedded Systems Engineer
+
+Skills: MATLAB, Verilog HDL, Embedded Systems, AI, Digital Design, GitHub
+
+Include sections:
+
+1. AI Working Style
+
+
+2. Strengths & Growth Areas
+
+
+3. Type of AI User (Research-Driven Builder)
+
+
+4. What Makes Me Different
+
+
+5. Core Tech Stack
+
+
+6. Best Future Career Paths
+
+
+7. Learning Style
+
+
+
+Career Interests: VLSI Design, ASIC Design, FPGA, Embedded Systems, AI Hardware Engineering
+
+Theme: Futuristic semiconductor lab, AI dashboards, chip design graphics, holographic UI panels, neon blue/cyan cyber-tech aesthetic, dark luxury background, premium infographic layout, magazine-cover quality, LinkedIn-ready.
+
+Add glowing semiconductor chips, circuit patterns, AI neural network visuals, glassmorphism panels, professional typography, and ultra-detailed 8K quality. No watermark, no spelling mistakes, clean and highly professional design.
